@@ -29,24 +29,30 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="http://aa.usno.navy.mil/faq/index.php" target="_blank" rel="noopener">Astronomical Information Center</a>
 
-<a href="http://10.40.75.29/wp/wp-content/uploads/2017/04/timezones4.gif" target="_blank" rel="noopener"><img class="alignnone wp-image-264 size-full" src="http://10.40.75.29/wp/wp-content/uploads/2017/04/timezones4.gif" alt="" width="589" height="250" /></a>
 
-<a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjNiPLZ2-PaAhWS_p8KHVA1DNQQFggnMAA&url=http%3A%2F%2Faa.usno.navy.mil%2Fgraphics%2FTimeZoneMap_160818.pdf&usg=AOvVaw3h8eX4tPsCpeuZjhZARvuL" target="_blank" rel="noopener">Time Zone Map</a>
 
-<iframe style="width: 100%; height: 650px; border: none;" src="http://10.40.75.29/wp/wp-content/uploads/2017/11/TimeZoneMap_160818.pdf" width="300" height="300"></iframe>
+
 <a href="https://www.fcc.gov/consumers/guides/antennas-and-digital-television" target="_blank" rel="noopener noreferrer">Antennas and Digital Television</a>
+<br>
 <a href="https://www.fcc.gov/general/digital-television" target="_blank" rel="noopener noreferrer">Digital Television</a>
+<br>
 <a href="https://www.fcc.gov/media/engineering/dtvmaps" target="_blank" rel="noopener noreferrer">DTV Maps</a>
+<br>
 <a href="https://www.fcc.gov/general/emergency-alert-system-eas" target="_blank" rel="noopener noreferrer">EAS</a>
+<br>
 <a href="https://www.fcc.gov/media/radio/findvalues" target="_blank" rel="noopener noreferrer">Find Values (Conversions)</a>
+<br>
 <a href="https://www.fcc.gov/tools" target="_blank" rel="noopener noreferrer">Tools</a>
 <h2>ATSC</h2>
+<br>
 <a href="http://atsc.org/standards/" target="_blank" rel="noopener noreferrer">Standards</a>
 <h2>NOAA</h2>
+<br>
 <a href="http://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">Space Weather Prediction Center</a>
 <h2>NTIA</h2>
+<br>
 <p id="page-title" class="title"><a href="https://www.ntia.doc.gov/page/federal-government-spectrum-use-reports-225mhz-6ghz" target="_blank" rel="noopener noreferrer">Federal Government Spectrum Use</a></p>
-
+<br>
 <h2 class="title">Sony</h2>
 <a href="https://www.servicesplus.sel.sony.com/default.aspx?CSRT=18255915020271511847" target="_blank" rel="noopener noreferrer">Sony Service Plus</a>
 <h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
