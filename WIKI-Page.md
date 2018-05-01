@@ -31,7 +31,7 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="http://10.40.75.29/wp/wp-content/uploads/2017/04/timezones4.gif" target="_blank" rel="noopener"><img class="alignnone wp-image-264 size-full" src="http://10.40.75.29/wp/wp-content/uploads/2017/04/timezones4.gif" alt="" width="589" height="250" /></a>
 
-<a href="http://10.40.75.29/wp/wp-content/uploads/2017/11/TimeZoneMap_160818.pdf" target="_blank" rel="noopener">Time Zone Map</a>
+<a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjNiPLZ2-PaAhWS_p8KHVA1DNQQFggnMAA&url=http%3A%2F%2Faa.usno.navy.mil%2Fgraphics%2FTimeZoneMap_160818.pdf&usg=AOvVaw3h8eX4tPsCpeuZjhZARvuL" target="_blank" rel="noopener">Time Zone Map</a>
 
 <iframe style="width: 100%; height: 650px; border: none;" src="http://10.40.75.29/wp/wp-content/uploads/2017/11/TimeZoneMap_160818.pdf" width="300" height="300"></iframe>
 <a href="https://www.fcc.gov/consumers/guides/antennas-and-digital-television" target="_blank" rel="noopener noreferrer">Antennas and Digital Television</a>
