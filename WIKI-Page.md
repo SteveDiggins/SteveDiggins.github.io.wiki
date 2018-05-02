@@ -76,8 +76,8 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener">USGS</a><br>
 
 <a href="http://www.calfire.ca.gov/general/firemaps" target="_blank" rel="noopener">Cal Fire</a><br>
-https://www.sce.com/wps/portal/home/outage-center/check-outage-status/
 
+<a href="https://www.sce.com/wps/portal/home/outage-center/check-outage-status/" target="_blank" rel="noopener">SCE Outages</a><br>
 
 
 
