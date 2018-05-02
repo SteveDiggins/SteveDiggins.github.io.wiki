@@ -57,17 +57,18 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://www.servicesplus.sel.sony.com/default.aspx?CSRT=18255915020271511847" target="_blank" rel="noopener noreferrer">Sony Service Plus</a>
 <h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
 <h1><a href="http://www.calfire.ca.gov/general/firemaps" target="_blank" rel="noopener">California Statewide Fire Map</a></h1>
-<iframe src="https://www.google.com/maps/d/embed?mid=1TOEFA857tOVxtewW1DH6neG1Sm0&amp;hl=en" width="640" height="480"></iframe>
+
 <h3><a href="http://www.scsn.org/" target="_blank" rel="noopener">California Integrated Seismic Network (CISN) </a></h3>
 <h3><a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener">USGS</a></h3>
-<iframe src="https://earthquake.usgs.gov/earthquakes/map/#%7B%22autoUpdate%22%3A%5B%22autoUpdate%22%5D%2C%22basemap%22%3A%22grayscale%22%2C%22feed%22%3A%221day_m25%22%2C%22listFormat%22%3A%22default%22%2C%22mapposition%22%3A%5B%5B30.92107637538488%2C-135.87890625%5D%2C%5B42.924251753870685%2C-102.12890625%5D%5D%2C%22overlays%22%3A%5B%22plates%22%5D%2C%22restrictListToMap%22%3A%5B%22restrictListToMap%22%5D%2C%22search%22%3Anull%2C%22sort%22%3A%22newest%22%2C%22timezone%22%3A%22utc%22%2C%22viewModes%22%3A%5B%22map%22%5D%2C%22event%22%3Anull%7D" width="1000" height="800"></iframe>
-<h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
-<a href="http://www.wrh.noaa.gov/lox/" target="_blank" rel="noopener noreferrer">NWS Forecast Office Los Angeles, CA</a>
-<a href="http://w2.weather.gov/climate/index.php?wfo=lox" target="_blank" rel="noopener noreferrer">National Weather Service Los Angeles/Oxnard</a>
-<a href="http://www.nws.noaa.gov/nwr/coverage/site2.php?State=CA&amp;Site=KWO37" target="_blank" rel="noopener noreferrer">NWR Transmitter KWO37 162.550</a>
-<a href="http://www.swpc.noaa.gov" target="_blank" rel="noopener noreferrer">Space Weather Conditions</a>
-<a href="https://www.esrl.noaa.gov/gmd/grad/solcalc/" target="_blank" rel="noopener noreferrer">NOAA Solar Calculator</a>
-<a href="https://www.ntia.doc.gov/" target="_blank" rel="noopener">National Telecommunications and Information Administration</a>
 
-<iframe style="width: 100%; height: 600px; border: none;" src="https://www.ntia.doc.gov/files/ntia/publications/2003-allochrt.pdf" width="300" height="150"></iframe>
+<h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
+<br>
+<a href="http://www.wrh.noaa.gov/lox/" target="_blank" rel="noopener noreferrer">NWS Forecast Office Los Angeles, CA</a><br>
+<a href="http://w2.weather.gov/climate/index.php?wfo=lox" target="_blank" rel="noopener noreferrer">National Weather Service Los Angeles/Oxnard</a><br>
+<a href="http://www.nws.noaa.gov/nwr/coverage/site2.php?State=CA&amp;Site=KWO37" target="_blank" rel="noopener noreferrer">NWR Transmitter KWO37 162.550</a><br>
+<a href="http://www.swpc.noaa.gov" target="_blank" rel="noopener noreferrer">Space Weather Conditions</a><br>
+<a href="https://www.esrl.noaa.gov/gmd/grad/solcalc/" target="_blank" rel="noopener noreferrer">NOAA Solar Calculator</a><br>
+<a href="https://www.ntia.doc.gov/" target="_blank" rel="noopener">National Telecommunications and Information Administration</a><br>
+
+
 
