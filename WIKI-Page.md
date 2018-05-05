@@ -1,11 +1,6 @@
 Welcome to the SteveDiggins.github.io wiki!
 
 
-<a href="http://10.40.75.29/wp/wp-content/uploads/2017/11/WWV.jpg"><img class="alignnone wp-image-508 size-full" src="http://10.40.75.29/wp/wp-content/uploads/2017/11/WWV.jpg" alt="" width="760" height="577" /></a>
-
-<a href="http://10.40.75.29/wp/wp-content/uploads/2018/04/wwv_timecode_1.jpg"><img class="alignnone wp-image-661 size-full" src="http://10.40.75.29/wp/wp-content/uploads/2018/04/wwv_timecode_1.jpg" alt="" width="760" height="611" /></a>
-
-<a href="http://10.40.75.29/wp/wp-content/uploads/2017/11/WWVH.jpg"><img class="alignnone wp-image-510 size-full" src="http://10.40.75.29/wp/wp-content/uploads/2017/11/WWVH.jpg" alt="" width="760" height="536" /></a>
 
 <a href="http://tf.nist.gov/tf-cgi/servers.cgi" target="_blank" rel="noopener noreferrer">NIST Internet Time Servers</a>
 
