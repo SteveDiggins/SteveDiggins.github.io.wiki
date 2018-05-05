@@ -53,6 +53,8 @@ Welcome to the SteveDiggins.github.io wiki!
 <br>
 <p id="page-title" class="title"><a href="https://www.ntia.doc.gov/page/federal-government-spectrum-use-reports-225mhz-6ghz" target="_blank" rel="noopener noreferrer">Federal Government Spectrum Use</a></p>
 <br>
+<a href="https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf" target="_blank" rel="noopener noreferrer">Spectrum Chart</a></p>
+<br>
 <h2 class="title">Sony</h2>
 <a href="https://www.servicesplus.sel.sony.com/default.aspx?CSRT=18255915020271511847" target="_blank" rel="noopener noreferrer">Sony Service Plus</a>
 <h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
