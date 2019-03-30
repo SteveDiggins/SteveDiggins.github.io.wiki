@@ -60,7 +60,7 @@ Welcome to the SteveDiggins.github.io wiki!
 <h3><a href="http://www.scsn.org/" target="_blank" rel="noopener">California Integrated Seismic Network (CISN) </a></h3>
 <h3><a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener">USGS</a></h3>
 
-<h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
+
 <br>
 <a href="http://www.wrh.noaa.gov/lox/" target="_blank" rel="noopener noreferrer">NWS Forecast Office Los Angeles, CA</a><br>
 <a href="http://w2.weather.gov/climate/index.php?wfo=lox" target="_blank" rel="noopener noreferrer">National Weather Service Los Angeles/Oxnard</a><br>
