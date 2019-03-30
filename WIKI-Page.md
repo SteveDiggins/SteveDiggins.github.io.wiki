@@ -10,8 +10,9 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="https://www.nist.gov/sites/default/files/documents/2017/04/28/SP-432-NIST-Time-and-Frequency-Services-2012-02-13.pdf" target="_blank" rel="noopener">NIST Special Publication 432, 2002 Edition</a>
 
+[Fundamentals of Time and Frequency](         SteveDiggins.github.io/1498.pdf       )
+
 <a href="https://www.nist.gov/physical-measurement-laboratory/special-publication-811" target="_blank" rel="noopener">Guide for the Use of the International System of Units (SI)</a>
- <iframe src="SteveDiggins.github.io/1498.pdf" height="200" width="300"></iframe> 
 
 <a href="https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst" target="_blank" rel="noopener">Daylight Saving Time Rules</a>
 
