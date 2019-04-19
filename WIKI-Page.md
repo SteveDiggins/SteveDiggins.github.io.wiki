@@ -84,3 +84,5 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://aa.usno.navy.mil/data/docs/RS_OneYear.php" target="_blank" rel="noopener">Sun or Moon Rise/Set Table for One Year</a><br>
 
 <a href="https://aa.usno.navy.mil/data/index.php" target="_blank" rel="noopener">Data Services</a><br>
+
+<a href="https://www.tondering.dk/claus/calendar.html" target="_blank" rel="noopener">Calendar FAQ</a><br>
