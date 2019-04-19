@@ -42,7 +42,7 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://www.fcc.gov/tools" target="_blank" rel="noopener noreferrer">Tools</a>
 
 <a href="http://atsc.org/standards/" target="_blank" rel="noopener noreferrer">ATSC Standards</a>
-"http://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">NOAA Space Weather Prediction Center</a>
+<a href="http://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">NOAA Space Weather Prediction Center</a>
 
 <br>
 <p id="page-title" class="title"><a href="https://www.ntia.doc.gov/page/federal-government-spectrum-use-reports-225mhz-6ghz" target="_blank" rel="noopener noreferrer">NTIA Federal Government Spectrum Use</a></p>
