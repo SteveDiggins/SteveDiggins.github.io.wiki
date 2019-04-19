@@ -81,3 +81,6 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="https://aa.usno.navy.mil/data/docs/JulianDate.php#juld" target="_blank" rel="noopener">Julian date to Calendar date</a><br>
 
+<a href="https://aa.usno.navy.mil/data/docs/RS_OneYear.php" target="_blank" rel="noopener">Sun or Moon Rise/Set Table for One Year</a><br>
+
+<a href="https://aa.usno.navy.mil/data/index.php" target="_blank" rel="noopener">Data Services</a><br>
