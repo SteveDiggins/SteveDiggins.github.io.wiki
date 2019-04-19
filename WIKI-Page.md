@@ -40,12 +40,9 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://www.fcc.gov/media/radio/findvalues" target="_blank" rel="noopener noreferrer">Find Values (Conversions)</a>
 <br>
 <a href="https://www.fcc.gov/tools" target="_blank" rel="noopener noreferrer">Tools</a>
-<h2>ATSC</h2>
-<br>
-<a href="http://atsc.org/standards/" target="_blank" rel="noopener noreferrer">Standards</a>
-<h2>NOAA</h2>
-<br>
-<a href="http://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">Space Weather Prediction Center</a>
+
+<a href="http://atsc.org/standards/" target="_blank" rel="noopener noreferrer">ATSC Standards</a>
+"http://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">NOAA Space Weather Prediction Center</a>
 <h2>NTIA</h2>
 <br>
 <p id="page-title" class="title"><a href="https://www.ntia.doc.gov/page/federal-government-spectrum-use-reports-225mhz-6ghz" target="_blank" rel="noopener noreferrer">Federal Government Spectrum Use</a></p>
@@ -78,5 +75,5 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="https://www.sce.com/wps/portal/home/outage-center/check-outage-status/" target="_blank" rel="noopener">SCE Outages</a><br>
 
-
+<a href="https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html" target="_blank" rel="noopener">Calendars by L. E. Doggett</a><br>
 
