@@ -43,19 +43,19 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="http://atsc.org/standards/" target="_blank" rel="noopener noreferrer">ATSC Standards</a>
 "http://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">NOAA Space Weather Prediction Center</a>
-<h2>NTIA</h2>
-<br>
-<p id="page-title" class="title"><a href="https://www.ntia.doc.gov/page/federal-government-spectrum-use-reports-225mhz-6ghz" target="_blank" rel="noopener noreferrer">Federal Government Spectrum Use</a></p>
-<br>
-<a href="https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf" target="_blank" rel="noopener noreferrer">Spectrum Chart</a></p>
-<br>
-<h2 class="title">Sony</h2>
-<a href="https://www.servicesplus.sel.sony.com/default.aspx?CSRT=18255915020271511847" target="_blank" rel="noopener noreferrer">Sony Service Plus</a>
-<h3 class="entry-title main_title"><a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a></h3>
-<h1><a href="http://www.calfire.ca.gov/general/firemaps" target="_blank" rel="noopener">California Statewide Fire Map</a></h1>
 
-<h3><a href="http://www.scsn.org/" target="_blank" rel="noopener">California Integrated Seismic Network (CISN) </a></h3>
-<h3><a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener">USGS</a></h3>
+<br>
+<p id="page-title" class="title"><a href="https://www.ntia.doc.gov/page/federal-government-spectrum-use-reports-225mhz-6ghz" target="_blank" rel="noopener noreferrer">NTIA Federal Government Spectrum Use</a></p>
+<br>
+<a href="https://www.ntia.doc.gov/files/ntia/publications/january_2016_spectrum_wall_chart.pdf" target="_blank" rel="noopener noreferrer">NTIA Spectrum Chart</a></p>
+<br>
+
+<a href="https://www.servicesplus.sel.sony.com/default.aspx?CSRT=18255915020271511847" target="_blank" rel="noopener noreferrer">Sony Service Plus</a>
+<a href="https://mynasadata.larc.nasa.gov/latitudelongitude-finder/" target="_blank" rel="noopener">Latitude/Longitude Finder</a>
+<a href="http://www.calfire.ca.gov/general/firemaps" target="_blank" rel="noopener">California Statewide Fire Map</a>
+
+<a href="http://www.scsn.org/" target="_blank" rel="noopener">California Integrated Seismic Network (CISN) </a>
+<a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener">USGS</a>
 
 
 <br>
@@ -76,4 +76,8 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://www.sce.com/wps/portal/home/outage-center/check-outage-status/" target="_blank" rel="noopener">SCE Outages</a><br>
 
 <a href="https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html" target="_blank" rel="noopener">Calendars by L. E. Doggett</a><br>
+
+<a href="http://mirror.thelifeofkenneth.com/lib/QEX/" target="_blank" rel="noopener">QEX</a><br>
+
+<a href="https://aa.usno.navy.mil/data/docs/JulianDate.php#juld" target="_blank" rel="noopener">Julian date to Calendar date</a><br>
 
