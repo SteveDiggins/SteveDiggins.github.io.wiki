@@ -86,3 +86,7 @@ Welcome to the SteveDiggins.github.io wiki!
 <a href="https://aa.usno.navy.mil/data/index.php" target="_blank" rel="noopener">Data Services</a><br>
 
 <a href="https://www.tondering.dk/claus/calendar.html" target="_blank" rel="noopener">Calendar FAQ</a><br>
+
+<a href="http://www.fcctests.com/neets/Neets.htm" target="_blank" rel="noopener">Neets</a><br>
+
+<a href="https://bowie.gsfc.nasa.gov/time/" target="_blank" rel="noopener">Modified Julian Dates</a><br>
