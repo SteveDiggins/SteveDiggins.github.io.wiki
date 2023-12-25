@@ -90,4 +90,4 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="http://www.fcctests.com/neets/Neets.htm" target="_blank" rel="noopener">Neets</a><br>
 
-<a href="https://bowie.gsfc.nasa.gov/time/" target="_blank" rel="noopener">Modified Julian Dates</a><br>
+<a href="https://www-air.larc.nasa.gov/tools/jday.htm" target="_blank" rel="noopener">Modified Julian Dates</a><br>
