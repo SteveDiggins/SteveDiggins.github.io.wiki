@@ -5,12 +5,6 @@ Welcome to the SteveDiggins.github.io wiki!
 
 <a href="http://tf.nist.gov/tf-cgi/servers.cgi" target="_blank" rel="noopener noreferrer">NIST Internet Time Servers</a>
 
-<a href="http://www.usno.navy.mil/USNO/time" target="_blank" rel="noopener noreferrer">USNO Time</a>
-
-<a href="http://tycho.usno.navy.mil/gps.html" target="_blank" rel="noopener">USNO GPS Timing Operations</a>
-
-<a href="https://www.nist.gov/sites/default/files/documents/2017/04/28/SP-432-NIST-Time-and-Frequency-Services-2012-02-13.pdf" target="_blank" rel="noopener">NIST Special Publication 432, 2002 Edition</a>
-
 [Fundamentals of Time and Frequency](https://github.com/SteveDiggins/SteveDiggins.github.io/blob/master/1498.pdf)
 
 <a href="https://www.nist.gov/physical-measurement-laboratory/special-publication-811" target="_blank" rel="noopener">Guide for the Use of the International System of Units (SI)</a>
